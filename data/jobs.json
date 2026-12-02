@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-01T13:26:10.607Z",
+  "lastScan": "2026-12-02T19:33:35.083Z",
   "jobs": [
     {
       "id": "sail-young-professionals-recruitment-2026-rourkela-steel-plant",
@@ -261,34 +261,6 @@
       ],
       "firstSeen": "2026-07-18T01:47:21.775Z",
       "pdfUrl": "https://rac.gov.in/download/advt_156_v2.pdf"
-    },
-    {
-      "id": "indian-oil-corporation-limited-iocl-executive-posts-engineers-officers-law-offic",
-      "source": "psu-sweep",
-      "org": "HAL",
-      "title": "Junior Executive (Short-term basis)",
-      "summary": "Recruitment of 150 Junior Executives on a short-term basis for engineering graduates in various disciplines including Mechanical.",
-      "advtNo": "HAL/CHRC-TAR/RECT-03/2026",
-      "posts": 150,
-      "url": "https://hal-india.co.in/Careers",
-      "pdfUrl": "https://www.freejobalert.com/wp-content/uploads/2026/10/HAL-Junior-Executive-Recruitment-2026-Notification.pdf",
-      "status": "closed",
-      "opensOn": "2026-10-07",
-      "closesOn": "2026-10-17",
-      "expected": "Interview in November 2026.",
-      "fit": "moderate",
-      "fitLabel": "Core engineering role, Mechanical eligible.",
-      "tags": [
-        "Engineering",
-        "Short-term"
-      ],
-      "minExperienceYears": null,
-      "maxAgeYears": null,
-      "qualification": null,
-      "experienceNote": null,
-      "eligibility": null,
-      "eligibilityReason": null,
-      "firstSeen": "2026-08-15T00:55:47.634Z"
     },
     {
       "id": "state-bank-of-india-specialist-cadre-officer-various-disciplines",
@@ -1963,34 +1935,6 @@
       "firstSeen": "2026-11-09T03:55:35.839Z"
     },
     {
-      "id": "uppsc-assistant-architect-planner-sports-officer-programmer-grade-2-exam-2026",
-      "source": "regulators-sweep",
-      "org": "UPPSC",
-      "title": "Assistant Architect Planner, Sports Officer, Programmer Grade 2",
-      "summary": "Recruitment for 25 vacancies across three different posts: Assistant Architect Planner, Sports Officer, and Programmer Grade 2.",
-      "advtNo": "A-5/E-1/2026",
-      "posts": 25,
-      "url": "https://uppsc.up.nic.in/",
-      "pdfUrl": null,
-      "status": "open",
-      "opensOn": "2026-11-04",
-      "closesOn": "2026-12-04",
-      "expected": null,
-      "fit": "gated",
-      "fitLabel": "Gated for Programmer Grade 2 (requires CS/IT/Electronics degree). Low for Assistant Architect Planner and Sports Officer (specialized roles, not management or IT).",
-      "tags": [
-        "IT",
-        "Specialized"
-      ],
-      "minExperienceYears": null,
-      "maxAgeYears": null,
-      "qualification": null,
-      "experienceNote": null,
-      "eligibility": null,
-      "eligibilityReason": null,
-      "firstSeen": "2026-12-01T13:23:11.379Z"
-    },
-    {
       "id": "oil-and-natural-gas-corporation-limited-ongc-apprentice-recruitment-2026-27",
       "source": "psu-sweep",
       "org": "Indian Oil Corporation Limited (IOCL)",
@@ -2125,6 +2069,34 @@
       "firstSeen": "2026-11-25T06:25:17.636Z"
     },
     {
+      "id": "uppsc-combined-state-upper-subordinate-services-pcs-exam",
+      "source": "uppsc",
+      "org": "UPPSC",
+      "title": "Combined State / Upper Subordinate Services (PCS) Exam",
+      "summary": "State civil services examination conducted by UPPSC for administrative and management roles across Uttar Pradesh departments. Selection via Prelims, Mains, and Interview. Open to all graduates.",
+      "advtNo": "A-1/E-1/2026",
+      "posts": null,
+      "url": "https://uppsc.up.nic.in/",
+      "pdfUrl": null,
+      "status": "open",
+      "opensOn": null,
+      "closesOn": "2026-12-06",
+      "expected": null,
+      "fit": "strong",
+      "fitLabel": "Strong fit — management",
+      "tags": [
+        "Any graduate",
+        "State PSC"
+      ],
+      "minExperienceYears": null,
+      "maxAgeYears": null,
+      "qualification": null,
+      "experienceNote": null,
+      "eligibility": null,
+      "eligibilityReason": null,
+      "firstSeen": "2026-12-02T19:28:46.213Z"
+    },
+    {
       "id": "bharat-electronics-limited-senior-engineer-recruitment",
       "source": "psu-sweep",
       "org": "BEL",
@@ -2256,6 +2228,34 @@
       "eligibility": null,
       "eligibilityReason": null,
       "firstSeen": "2026-12-01T13:25:36.358Z"
+    },
+    {
+      "id": "uppsc-assistant-architect-planner-sports-officer-programmer-grade-2-exam-2026",
+      "source": "uppsc",
+      "org": "UPPSC",
+      "title": "Programmer Grade-2 Examination",
+      "summary": "Programmer Grade-2 recruitment by UPPSC. Requires specific technical computing degrees like B.Tech in CS/IT or MCA, making it degree-gated for non-CS engineers.",
+      "advtNo": "A-5/E-1/2026",
+      "posts": 25,
+      "url": "https://uppsc.up.nic.in/",
+      "pdfUrl": null,
+      "status": "open",
+      "opensOn": "2026-11-04",
+      "closesOn": "2026-12-11",
+      "expected": null,
+      "fit": "gated",
+      "fitLabel": "Degree-gated: CS/IT/MCA",
+      "tags": [
+        "IT role",
+        "Degree-gated"
+      ],
+      "minExperienceYears": null,
+      "maxAgeYears": null,
+      "qualification": null,
+      "experienceNote": null,
+      "eligibility": null,
+      "eligibilityReason": null,
+      "firstSeen": "2026-12-01T13:23:11.379Z"
     },
     {
       "id": "uttar-pradesh-public-service-commission-programmer-grade-2-recruitment-2026",
