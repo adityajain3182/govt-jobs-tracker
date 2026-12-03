@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-02T19:33:35.083Z",
+  "lastScan": "2026-12-03T23:08:45.818Z",
   "jobs": [
     {
       "id": "sail-young-professionals-recruitment-2026-rourkela-steel-plant",
@@ -1749,7 +1749,7 @@
       "posts": 17,
       "url": "https://ibpsreg.ibps.in/sbiameoct26/",
       "pdfUrl": "https://sbi.bank.in/documents/77530/57941334/04112026_FINAL+DRAFT+ADVERTISEMENT+CRPD-SCO_29_ENGINEER.pdf/4d1be5a0-727d-61b5-1ea4-85570f437345?t=1793788834905",
-      "status": "open",
+      "status": "closed",
       "opensOn": "2026-11-04",
       "closesOn": "2026-12-02",
       "expected": null,
@@ -2072,8 +2072,8 @@
       "id": "uppsc-combined-state-upper-subordinate-services-pcs-exam",
       "source": "uppsc",
       "org": "UPPSC",
-      "title": "Combined State / Upper Subordinate Services (PCS) Exam",
-      "summary": "State civil services examination conducted by UPPSC for administrative and management roles across Uttar Pradesh departments. Selection via Prelims, Mains, and Interview. Open to all graduates.",
+      "title": "Combined State / Upper Subordinate Services (PCS) Examination 2026",
+      "summary": "UPPSC PCS Examination 2026 for administrative and management roles across Uttar Pradesh state services. Eligibility: Any bachelor's degree. Selection through Prelims, Mains, and Interview.",
       "advtNo": "A-1/E-1/2026",
       "posts": null,
       "url": "https://uppsc.up.nic.in/",
@@ -2086,7 +2086,7 @@
       "fitLabel": "Strong fit — management",
       "tags": [
         "Any graduate",
-        "State PSC"
+        "State PCS"
       ],
       "minExperienceYears": null,
       "maxAgeYears": null,
@@ -2155,19 +2155,22 @@
       "id": "sbi-specialist-cadre-officer-regular-basis",
       "source": "sbi",
       "org": "SBI",
-      "title": "Specialist Cadre Officer (Regular Basis)",
-      "summary": "Recruitment for Specialist Cadre Officer on a regular basis. Application window is from November 20, 2026, to December 10, 2026. Detailed eligibility and selection process are in the advertisement.",
+      "title": "Recruitment of Specialist Cadre Officer on Regular Basis",
+      "summary": "State Bank of India invites applications for Specialist Cadre Officer posts under advertisement CRPD/SCO/2026-27/31.",
       "advtNo": "CRPD/SCO/2026-27/31",
       "posts": null,
-      "url": "https://ibpsreg.ibps.in/sbifteoct26/",
+      "url": "https://sbi.bank.in/web/careers/current-openings",
       "pdfUrl": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
       "status": "open",
       "opensOn": "2026-11-20",
       "closesOn": "2026-12-10",
       "expected": null,
       "fit": "gated",
-      "fitLabel": "Degree-gated: CS/IT/Electronics (assumed tech role)",
-      "tags": [],
+      "fitLabel": "Specialist role",
+      "tags": [
+        "Banking",
+        "Specialist Cadre"
+      ],
       "minExperienceYears": null,
       "maxAgeYears": null,
       "qualification": null,
@@ -2233,8 +2236,8 @@
       "id": "uppsc-assistant-architect-planner-sports-officer-programmer-grade-2-exam-2026",
       "source": "uppsc",
       "org": "UPPSC",
-      "title": "Programmer Grade-2 Examination",
-      "summary": "Programmer Grade-2 recruitment by UPPSC. Requires specific technical computing degrees like B.Tech in CS/IT or MCA, making it degree-gated for non-CS engineers.",
+      "title": "Assistant Architect Planner / Sports Officer / Programmer Grade-2 Examination 2026",
+      "summary": "Recruitment for Assistant Architect Planner, Sports Officer, and Programmer Grade-2. Programmer Grade-2 requires a specific CS/IT degree or equivalent qualification.",
       "advtNo": "A-5/E-1/2026",
       "posts": 25,
       "url": "https://uppsc.up.nic.in/",
@@ -2244,10 +2247,9 @@
       "closesOn": "2026-12-11",
       "expected": null,
       "fit": "gated",
-      "fitLabel": "Degree-gated: CS/IT/MCA",
+      "fitLabel": "Degree-gated: CS/IT",
       "tags": [
-        "IT role",
-        "Degree-gated"
+        "Technical role"
       ],
       "minExperienceYears": null,
       "maxAgeYears": null,
