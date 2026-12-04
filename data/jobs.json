@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-03T23:08:45.818Z",
+  "lastScan": "2026-12-04T12:23:38.079Z",
   "jobs": [
     {
       "id": "sail-young-professionals-recruitment-2026-rourkela-steel-plant",
@@ -1777,7 +1777,7 @@
       "posts": 6,
       "url": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-36/apply",
       "pdfUrl": "https://sbi.bank.in/documents/77530/57941334/19112026_Detailed+Adv.-SCO-36.pdf/c8a2a1f1-9ee6-cd83-bac8-bdff3d856374?t=1795068909785",
-      "status": "open",
+      "status": "closed",
       "opensOn": "2026-11-19",
       "closesOn": "2026-12-03",
       "expected": null,
@@ -1805,7 +1805,7 @@
       "posts": 501,
       "url": "https://uppsc.up.nic.in/",
       "pdfUrl": "https://resultbharat.com/wp-content/uploads/2026/10/UPPSC-RO-ARO-2026-Notification-English.pdf",
-      "status": "open",
+      "status": "closed",
       "opensOn": "2026-11-21",
       "closesOn": "2026-12-03",
       "expected": null,
@@ -1832,7 +1832,7 @@
       "posts": 40,
       "url": "https://careers.ntpc.co.in",
       "pdfUrl": "https://careers.ntpc.co.in/recruitment_advt/Advt_18_26_English.pdf",
-      "status": "open",
+      "status": "closed",
       "opensOn": "2026-11-19",
       "closesOn": "2026-12-03",
       "expected": null,
@@ -3668,6 +3668,34 @@
       "eligibility": null,
       "eligibilityReason": null,
       "firstSeen": "2026-11-29T04:52:55.823Z"
+    },
+    {
+      "id": "rbi-officers-in-grade-a-general-panel-year-2026",
+      "source": "rbi",
+      "org": "RBI",
+      "title": "Officers in Grade 'A' (General) - Panel Year 2026",
+      "summary": "Recruitment of Officers in Grade 'A' (General) in Combined Seniority Group Cadre in Reserve Bank of India. Open to graduates, selection via phases and interview.",
+      "advtNo": null,
+      "posts": null,
+      "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5241",
+      "pdfUrl": null,
+      "status": "open",
+      "opensOn": "2026-12-04",
+      "closesOn": null,
+      "expected": null,
+      "fit": "strong",
+      "fitLabel": "Strong fit — management",
+      "tags": [
+        "Any graduate",
+        "Management"
+      ],
+      "minExperienceYears": null,
+      "maxAgeYears": null,
+      "qualification": null,
+      "experienceNote": null,
+      "eligibility": null,
+      "eligibilityReason": null,
+      "firstSeen": "2026-12-04T12:18:43.956Z"
     }
   ]
 }
