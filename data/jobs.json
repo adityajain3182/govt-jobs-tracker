@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-04T12:23:38.079Z",
+  "lastScan": "2026-12-05T05:35:14.190Z",
   "jobs": [
     {
       "id": "sail-young-professionals-recruitment-2026-rourkela-steel-plant",
@@ -1860,7 +1860,7 @@
       "posts": 191,
       "url": "https://rrbapply.gov.in/",
       "pdfUrl": null,
-      "status": "open",
+      "status": "closed",
       "opensOn": "2026-11-05",
       "closesOn": "2026-12-04",
       "expected": "Detailed notification with specific posts and eligibility.",
@@ -1888,7 +1888,7 @@
       "posts": 27,
       "url": "https://www.rrbapply.gov.in/",
       "pdfUrl": null,
-      "status": "open",
+      "status": "closed",
       "opensOn": "2026-11-05",
       "closesOn": "2026-12-04",
       "expected": null,
@@ -1916,7 +1916,7 @@
       "posts": 191,
       "url": "https://rrbapply.gov.in",
       "pdfUrl": null,
-      "status": "open",
+      "status": "closed",
       "opensOn": "2026-11-05",
       "closesOn": "2026-12-04",
       "expected": null,
