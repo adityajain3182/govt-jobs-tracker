@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-07T05:35:57.826Z",
+  "lastScan": "2026-12-08T09:19:37.844Z",
   "jobs": [
     {
       "id": "sail-young-professionals-recruitment-2026-rourkela-steel-plant",
@@ -2151,9 +2151,9 @@
     {
       "id": "uppsc-assistant-architect-planner-sports-officer-programmer-grade-2-exam-2026",
       "source": "uppsc",
-      "org": "UPPSC",
-      "title": "Assistant Architect Planner / Sports Officer / Programmer Grade-2 Examination",
-      "summary": "Multi-post recruitment examination by UPPSC including technical and programming roles. Programmer Grade-2 typically requires specific computer science qualifications.",
+      "org": "UPPSC · Uttar Pradesh PSC",
+      "title": "UP Programmer Grade-2 Examination-2026",
+      "summary": "UPPSC Programmer Grade-2 recruitment via Advt. No. A-5/E-1/2026. IT management and software post. Eligibility requirements apply for IT discipline.",
       "advtNo": "A-5/E-1/2026",
       "posts": 25,
       "url": "https://uppsc.up.nic.in/",
@@ -2163,9 +2163,9 @@
       "closesOn": "2026-12-11",
       "expected": null,
       "fit": "gated",
-      "fitLabel": "Degree-gated: CS/IT",
+      "fitLabel": "Degree-gated: IT/CS",
       "tags": [
-        "Technical posts"
+        "IT role"
       ],
       "minExperienceYears": null,
       "maxAgeYears": null,
@@ -2202,33 +2202,6 @@
       "eligibility": null,
       "eligibilityReason": null,
       "firstSeen": "2026-07-10T18:37:16.814Z"
-    },
-    {
-      "id": "uppsc-uttar-pradesh-psc-up-programmer-grade-2-examination-2026",
-      "source": "uppsc",
-      "org": "UPPSC · Uttar Pradesh PSC",
-      "title": "UP Programmer Grade-2 Examination-2026",
-      "summary": "UPPSC Programmer Grade-2 recruitment via Advt. No. A-5/E-1/2026. IT management and software post. Eligibility requirements apply for IT discipline.",
-      "advtNo": "A-5/E-1/2026",
-      "posts": null,
-      "url": "https://uppsc.up.nic.in/",
-      "pdfUrl": null,
-      "status": "open",
-      "opensOn": null,
-      "closesOn": "2026-12-11",
-      "expected": null,
-      "fit": "gated",
-      "fitLabel": "Degree-gated: IT/CS",
-      "tags": [
-        "IT role"
-      ],
-      "minExperienceYears": null,
-      "maxAgeYears": null,
-      "qualification": null,
-      "experienceNote": null,
-      "eligibility": null,
-      "eligibilityReason": null,
-      "firstSeen": "2026-12-07T05:31:09.173Z"
     },
     {
       "id": "oil-and-natural-gas-corporation-limited-ongc-apprentice-recruitment-trade-diplom",
@@ -3616,8 +3589,8 @@
       "id": "rbi-officers-in-grade-a-general-panel-year-2026",
       "source": "rbi",
       "org": "RBI",
-      "title": "Officers in Grade ‘A’ (General) - Panel Year 2026",
-      "summary": "Reserve Bank of India recruitment for Grade A Officers (General) under Combined Seniority Group Cadre. Open to general graduates. Selection includes preliminary and main exams followed by an interview.",
+      "title": "Officers in Grade 'A' (General) - 2026",
+      "summary": "Recruitment of Officers in Grade A (General) in Combined Seniority Group Cadre. Open to any graduate, selection via phase I, phase II online exams and interview.",
       "advtNo": null,
       "posts": null,
       "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5241",
