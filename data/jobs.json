@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-08T09:19:37.844Z",
+  "lastScan": "2026-12-09T08:55:25.685Z",
   "jobs": [
     {
       "id": "sail-young-professionals-recruitment-2026-rourkela-steel-plant",
@@ -2022,7 +2022,7 @@
       "posts": 17,
       "url": "https://bel-india.in",
       "pdfUrl": "https://www.indiangovtjobs.in/wp-content/uploads/2026/11/BEL-Deputy-Manager-Senior-Engineer-Recruitment-2026-Notification.pdf",
-      "status": "open",
+      "status": "closed",
       "opensOn": "2026-11-25",
       "closesOn": "2026-12-08",
       "expected": null,
@@ -2066,34 +2066,6 @@
       "eligibility": null,
       "eligibilityReason": null,
       "firstSeen": "2026-11-04T04:11:03.137Z"
-    },
-    {
-      "id": "sbi-specialist-cadre-officer-regular-basis",
-      "source": "sbi",
-      "org": "SBI",
-      "title": "Recruitment of Specialist Cadre Officer on Regular Basis",
-      "summary": "State Bank of India invites applications for Specialist Cadre Officer posts under advertisement CRPD/SCO/2026-27/31.",
-      "advtNo": "CRPD/SCO/2026-27/31",
-      "posts": null,
-      "url": "https://sbi.bank.in/web/careers/current-openings",
-      "pdfUrl": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
-      "status": "open",
-      "opensOn": "2026-11-20",
-      "closesOn": "2026-12-10",
-      "expected": null,
-      "fit": "gated",
-      "fitLabel": "Specialist role",
-      "tags": [
-        "Banking",
-        "Specialist Cadre"
-      ],
-      "minExperienceYears": null,
-      "maxAgeYears": null,
-      "qualification": null,
-      "experienceNote": null,
-      "eligibility": null,
-      "eligibilityReason": null,
-      "firstSeen": "2026-11-24T07:47:50.885Z"
     },
     {
       "id": "bel-trainee-engineer-panchkula-unit",
@@ -2151,9 +2123,9 @@
     {
       "id": "uppsc-assistant-architect-planner-sports-officer-programmer-grade-2-exam-2026",
       "source": "uppsc",
-      "org": "UPPSC · Uttar Pradesh PSC",
-      "title": "UP Programmer Grade-2 Examination-2026",
-      "summary": "UPPSC Programmer Grade-2 recruitment via Advt. No. A-5/E-1/2026. IT management and software post. Eligibility requirements apply for IT discipline.",
+      "org": "UPPSC",
+      "title": "Programmer Grade-2 Examination-2026",
+      "summary": "Programmer Grade-2 Examination 2026 by UPPSC. IT/Computer Science degree requirements typically apply, making this degree-gated for non-CS engineers.",
       "advtNo": "A-5/E-1/2026",
       "posts": 25,
       "url": "https://uppsc.up.nic.in/",
@@ -2163,9 +2135,10 @@
       "closesOn": "2026-12-11",
       "expected": null,
       "fit": "gated",
-      "fitLabel": "Degree-gated: IT/CS",
+      "fitLabel": "Degree-gated: CS/IT",
       "tags": [
-        "IT role"
+        "IT role",
+        "Degree-gated"
       ],
       "minExperienceYears": null,
       "maxAgeYears": null,
@@ -2202,6 +2175,34 @@
       "eligibility": null,
       "eligibilityReason": null,
       "firstSeen": "2026-07-10T18:37:16.814Z"
+    },
+    {
+      "id": "sbi-specialist-cadre-officer-regular-basis",
+      "source": "sbi",
+      "org": "SBI",
+      "title": "SBI Specialist Cadre Officer (SCO) Regular Basis",
+      "summary": "State Bank of India recruitment of Specialist Cadre Officers on regular basis. Check notification for eligibility, posts, and application details. Selection via shortlisting and interview/exam.",
+      "advtNo": "CRPD/SCO/2026-27/32",
+      "posts": null,
+      "url": "https://sbi.bank.in/web/careers/current-openings",
+      "pdfUrl": "https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598",
+      "status": "open",
+      "opensOn": "2026-11-20",
+      "closesOn": "2026-12-12",
+      "expected": null,
+      "fit": "strong",
+      "fitLabel": "Strong fit — management",
+      "tags": [
+        "Banking",
+        "Specialist Cadre"
+      ],
+      "minExperienceYears": null,
+      "maxAgeYears": null,
+      "qualification": null,
+      "experienceNote": null,
+      "eligibility": null,
+      "eligibilityReason": null,
+      "firstSeen": "2026-11-24T07:47:50.885Z"
     },
     {
       "id": "oil-and-natural-gas-corporation-limited-ongc-apprentice-recruitment-trade-diplom",
