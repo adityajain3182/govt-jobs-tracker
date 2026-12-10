@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-09T08:55:25.685Z",
+  "lastScan": "2026-12-10T12:26:12.027Z",
   "jobs": [
     {
       "id": "sail-young-professionals-recruitment-2026-rourkela-steel-plant",
@@ -261,34 +261,6 @@
       ],
       "firstSeen": "2026-07-18T01:47:21.775Z",
       "pdfUrl": "https://rac.gov.in/download/advt_156_v2.pdf"
-    },
-    {
-      "id": "bel-senior-assistant-officer",
-      "source": "psu-sweep",
-      "org": "BEL",
-      "title": "Senior Assistant Officer",
-      "summary": "Recruitment for Senior Assistant Officer with specialization in Information Systems, Business Analytics, or Computer Applications.",
-      "advtNo": null,
-      "posts": 1,
-      "url": "https://bel-india.in/",
-      "pdfUrl": null,
-      "status": "closed",
-      "opensOn": null,
-      "closesOn": "2026-10-25",
-      "expected": null,
-      "fit": "gated",
-      "fitLabel": "Requires specific IT/CS/Electronics degree not held by candidate (B.Tech Mechanical).",
-      "tags": [
-        "IT",
-        "Management"
-      ],
-      "minExperienceYears": null,
-      "maxAgeYears": null,
-      "qualification": null,
-      "experienceNote": null,
-      "eligibility": null,
-      "eligibilityReason": null,
-      "firstSeen": "2026-10-26T02:35:30.391Z"
     },
     {
       "id": "uppsc-uttar-pradesh-legislative-department-various-posts-advt-d-6-e-1-2025",
@@ -2125,7 +2097,7 @@
       "source": "uppsc",
       "org": "UPPSC",
       "title": "Programmer Grade-2 Examination-2026",
-      "summary": "Programmer Grade-2 Examination 2026 by UPPSC. IT/Computer Science degree requirements typically apply, making this degree-gated for non-CS engineers.",
+      "summary": "Live advertisement for Programmer Grade-2 Examination-2026 under Advt. No. A-5/E-1/2026. Typically requires a degree with computer science/IT qualifications or specific PG/diploma in computer science.",
       "advtNo": "A-5/E-1/2026",
       "posts": 25,
       "url": "https://uppsc.up.nic.in/",
@@ -2137,8 +2109,7 @@
       "fit": "gated",
       "fitLabel": "Degree-gated: CS/IT",
       "tags": [
-        "IT role",
-        "Degree-gated"
+        "IT post"
       ],
       "minExperienceYears": null,
       "maxAgeYears": null,
@@ -3589,9 +3560,9 @@
     {
       "id": "rbi-officers-in-grade-a-general-panel-year-2026",
       "source": "rbi",
-      "org": "RBI",
-      "title": "Officers in Grade 'A' (General) - 2026",
-      "summary": "Recruitment of Officers in Grade A (General) in Combined Seniority Group Cadre. Open to any graduate, selection via phase I, phase II online exams and interview.",
+      "org": "Reserve Bank of India",
+      "title": "Officers in Grade 'A' (General) - Panel Year 2026",
+      "summary": "Recruitment for Officers in Grade 'A' (General) in Combined Seniority Group Cadre. Open to any graduate including engineering backgrounds. Selection involves Phase I, Phase II online examinations and an interview.",
       "advtNo": null,
       "posts": null,
       "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5241",
@@ -3604,7 +3575,7 @@
       "fitLabel": "Strong fit — management",
       "tags": [
         "Any graduate",
-        "Management"
+        "Management role"
       ],
       "minExperienceYears": null,
       "maxAgeYears": null,
