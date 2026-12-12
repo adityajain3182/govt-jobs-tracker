@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-11T13:07:06.680Z",
+  "lastScan": "2026-12-12T13:15:13.825Z",
   "jobs": [
     {
       "id": "sail-young-professionals-recruitment-2026-rourkela-steel-plant",
@@ -917,31 +917,6 @@
       "eligibility": null,
       "eligibilityReason": null,
       "firstSeen": "2026-10-27T03:07:29.285Z"
-    },
-    {
-      "id": "sbi-specialist-cadre-officers-fixed-term-employment",
-      "source": "sbi",
-      "org": "SBI",
-      "title": "Specialist Cadre Officers (Fixed Term Employment)",
-      "summary": "Engagement of Specialist Cadre Officers on a fixed-term employment basis. Online registration was extended till November 16, 2026.",
-      "advtNo": "CRPD/SCO/2026-27/30",
-      "posts": null,
-      "url": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-30/apply",
-      "pdfUrl": "https://sbi.bank.in/documents/77530/57941334/17102026_Detail_ADV_CRPD_SCO_2026-27_30.pdf/226b6572-e6bd-2b73-f266-dc7db9b282bd?t=1792240760461",
-      "status": "closed",
-      "opensOn": null,
-      "closesOn": "2026-11-16",
-      "expected": null,
-      "fit": "gated",
-      "fitLabel": "Degree-gated: CS/IT/Electronics (assumed tech role)",
-      "tags": [],
-      "minExperienceYears": null,
-      "maxAgeYears": null,
-      "qualification": null,
-      "experienceNote": null,
-      "eligibility": null,
-      "eligibilityReason": null,
-      "firstSeen": "2026-11-26T06:14:09.444Z"
     },
     {
       "id": "national-institute-of-electronics-and-information-technology-nielit-programmer-a",
@@ -1964,7 +1939,7 @@
       "posts": 25,
       "url": "https://uppsc.up.nic.in/",
       "pdfUrl": null,
-      "status": "open",
+      "status": "closed",
       "opensOn": "2026-11-04",
       "closesOn": "2026-12-11",
       "expected": null,
@@ -2008,34 +1983,6 @@
       "eligibility": null,
       "eligibilityReason": null,
       "firstSeen": "2026-07-10T18:37:16.814Z"
-    },
-    {
-      "id": "sbi-specialist-cadre-officer-regular-basis",
-      "source": "sbi",
-      "org": "SBI",
-      "title": "SBI Specialist Cadre Officer (SCO) Regular Basis",
-      "summary": "State Bank of India recruitment of Specialist Cadre Officers on regular basis. Check notification for eligibility, posts, and application details. Selection via shortlisting and interview/exam.",
-      "advtNo": "CRPD/SCO/2026-27/32",
-      "posts": null,
-      "url": "https://sbi.bank.in/web/careers/current-openings",
-      "pdfUrl": "https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598",
-      "status": "open",
-      "opensOn": "2026-11-20",
-      "closesOn": "2026-12-12",
-      "expected": null,
-      "fit": "strong",
-      "fitLabel": "Strong fit — management",
-      "tags": [
-        "Banking",
-        "Specialist Cadre"
-      ],
-      "minExperienceYears": null,
-      "maxAgeYears": null,
-      "qualification": null,
-      "experienceNote": null,
-      "eligibility": null,
-      "eligibilityReason": null,
-      "firstSeen": "2026-11-24T07:47:50.885Z"
     },
     {
       "id": "oil-and-natural-gas-corporation-limited-ongc-apprentice-recruitment-trade-diplom",
@@ -2092,6 +2039,34 @@
       "eligibility": null,
       "eligibilityReason": null,
       "firstSeen": "2026-11-23T05:02:47.744Z"
+    },
+    {
+      "id": "sbi-manager-security-deputy-manager",
+      "source": "sbi",
+      "org": "SBI",
+      "title": "Manager (Security) / Deputy Manager",
+      "summary": "Recruitment of Specialist Cadre Officers for Manager (Security) / Deputy Manager posts. Registration extended till 12.12.2026.",
+      "advtNo": "CRPD/SCO/2026-27/28",
+      "posts": null,
+      "url": "https://sbi.bank.in/web/careers/current-openings",
+      "pdfUrl": "https://sbi.bank.in/documents/77530/57941334/03112026_1_ADV_Security+Officer.pdf/69e017fe-5e1c-6312-c285-8855f9882102?t=1793713497818",
+      "status": "open",
+      "opensOn": null,
+      "closesOn": "2026-12-12",
+      "expected": null,
+      "fit": "moderate",
+      "fitLabel": "Moderate fit — Security / Core",
+      "tags": [
+        "Security Officer",
+        "Manager"
+      ],
+      "minExperienceYears": null,
+      "maxAgeYears": null,
+      "qualification": null,
+      "experienceNote": null,
+      "eligibility": null,
+      "eligibilityReason": null,
+      "firstSeen": "2026-12-12T13:10:09.304Z"
     },
     {
       "id": "hindustan-aeronautics-limited-hal-accessories-division-lucknow-degree-apprentice",
@@ -2176,6 +2151,34 @@
       "firstSeen": "2026-08-13T01:17:02.787Z"
     },
     {
+      "id": "sbi-specialist-cadre-officer-regular-basis",
+      "source": "sbi",
+      "org": "SBI",
+      "title": "Specialist Cadre Officer on Regular Basis",
+      "summary": "Recruitment of Specialist Cadre Officers on regular basis. Online application open from 30.11.2026 to 20.12.2026.",
+      "advtNo": "CRPD/SCO/2026-27/32",
+      "posts": null,
+      "url": "https://sbi.bank.in/web/careers/current-openings",
+      "pdfUrl": "https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598",
+      "status": "open",
+      "opensOn": "2026-11-30",
+      "closesOn": "2026-12-20",
+      "expected": null,
+      "fit": "gated",
+      "fitLabel": "Degree-gated: Specialized",
+      "tags": [
+        "Regular Basis",
+        "Banking"
+      ],
+      "minExperienceYears": null,
+      "maxAgeYears": null,
+      "qualification": null,
+      "experienceNote": null,
+      "eligibility": null,
+      "eligibilityReason": null,
+      "firstSeen": "2026-11-24T07:47:50.885Z"
+    },
+    {
       "id": "power-grid-corporation-of-india-powergrid-engineer-trainee-through-gate-2026",
       "source": "psu-sweep",
       "org": "Bharat Heavy Electricals Limited (BHEL)",
@@ -2252,6 +2255,34 @@
       "eligibility": null,
       "eligibilityReason": null,
       "firstSeen": "2026-11-30T05:29:52.127Z"
+    },
+    {
+      "id": "sbi-specialist-cadre-officers-fixed-term-employment",
+      "source": "sbi",
+      "org": "SBI",
+      "title": "Specialist Cadre Officer (Fixed Term Employment Basis)",
+      "summary": "Recruitment of Specialist Cadre Officers on Fixed Term Employment Basis. Application window open until 31.12.2026.",
+      "advtNo": "CRPD/SCO/2026-27/35",
+      "posts": null,
+      "url": "https://sbi.bank.in/web/careers/current-openings",
+      "pdfUrl": "https://sbi.bank.in/documents/77530/57941334/FINAL++ADVT+SCO+35++%281%29.pdf/7d8f73bd-bdec-6ff8-e50d-9dfea328a33e?t=1796884969238",
+      "status": "open",
+      "opensOn": "2026-12-10",
+      "closesOn": "2026-12-31",
+      "expected": null,
+      "fit": "gated",
+      "fitLabel": "Degree-gated: Specialized/Tech",
+      "tags": [
+        "Fixed Term",
+        "Experienced"
+      ],
+      "minExperienceYears": null,
+      "maxAgeYears": null,
+      "qualification": null,
+      "experienceNote": null,
+      "eligibility": null,
+      "eligibilityReason": null,
+      "firstSeen": "2026-11-26T06:14:09.444Z"
     },
     {
       "id": "bpsc-assistant-education-development-officer-aedo",
