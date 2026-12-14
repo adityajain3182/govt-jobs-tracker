@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-13T11:06:12.640Z",
+  "lastScan": "2026-12-14T11:53:59.979Z",
   "jobs": [
     {
       "id": "sail-young-professionals-recruitment-2026-rourkela-steel-plant",
@@ -261,34 +261,6 @@
       ],
       "firstSeen": "2026-07-18T01:47:21.775Z",
       "pdfUrl": "https://rac.gov.in/download/advt_156_v2.pdf"
-    },
-    {
-      "id": "isro-lpsc-technical-assistant-technician-b-draughtsman-b-and-fireman-a",
-      "source": "isro",
-      "org": "ISRO · IPRC",
-      "title": "Technical Assistant, Technician 'B', Cook 'A' and Fireman 'A'",
-      "summary": "Recruitment for Technical Assistant, Technician 'B', Cook 'A', and Fireman 'A' posts. Application deadline extended to 24.10.2026, with fee remittance until 29.10.2026. Mechanical Engineering candidates may be eligible for some technical roles.",
-      "advtNo": "IPRC/RMT/2026/01 dated 12.09.2026",
-      "posts": "Various posts",
-      "url": "https://www.isro.gov.in/IPRCRecruitment4.html",
-      "pdfUrl": null,
-      "status": "closed",
-      "opensOn": "2026-09-12",
-      "closesOn": "2026-10-29",
-      "expected": null,
-      "fit": "moderate",
-      "fitLabel": "Moderate fit — technical/engineering",
-      "tags": [
-        "Technical",
-        "Support"
-      ],
-      "minExperienceYears": null,
-      "maxAgeYears": null,
-      "qualification": null,
-      "experienceNote": null,
-      "eligibility": null,
-      "eligibilityReason": null,
-      "firstSeen": "2026-07-10T18:30:30.793Z"
     },
     {
       "id": "ntpc-limited-deputy-manager-other-posts",
@@ -3402,8 +3374,8 @@
       "id": "rbi-officers-in-grade-a-general-panel-year-2026",
       "source": "rbi",
       "org": "RBI",
-      "title": "Officers in Grade 'A' (General) - Panel Year 2026",
-      "summary": "Reserve Bank of India recruitment for Grade A Officers (General) in Combined Seniority Group Cadre. Open to general graduates. Selection includes preliminary exam, mains exam, and interview.",
+      "title": "Officers in Grade ‘A’ (General) - PY 2026",
+      "summary": "Reserve Bank of India recruitment for Grade A Officers (General) in Combined Seniority Group Cadre. Selection through phase-1, phase-2 exams and interview. Open to any graduate bachelor's degree holders.",
       "advtNo": null,
       "posts": null,
       "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5241",
@@ -3425,6 +3397,33 @@
       "eligibility": null,
       "eligibilityReason": null,
       "firstSeen": "2026-12-04T12:18:43.956Z"
+    },
+    {
+      "id": "rbi-director-iibm-guwahati",
+      "source": "rbi",
+      "org": "RBI",
+      "title": "Director, IIBM, Guwahati",
+      "summary": "Inviting applications for the post of Director at IIBM Guwahati under the aegis of RBI. Requires extensive academic/banking experience.",
+      "advtNo": null,
+      "posts": "1 post",
+      "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5171",
+      "pdfUrl": null,
+      "status": "open",
+      "opensOn": "2026-09-15",
+      "closesOn": null,
+      "expected": null,
+      "fit": "moderate",
+      "fitLabel": "Moderate fit — leadership",
+      "tags": [
+        "Executive"
+      ],
+      "minExperienceYears": null,
+      "maxAgeYears": null,
+      "qualification": null,
+      "experienceNote": null,
+      "eligibility": null,
+      "eligibilityReason": null,
+      "firstSeen": "2026-12-14T11:49:03.163Z"
     }
   ]
 }
