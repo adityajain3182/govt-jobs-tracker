@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-14T11:53:59.979Z",
+  "lastScan": "2026-12-15T17:56:14.227Z",
   "jobs": [
     {
       "id": "sail-young-professionals-recruitment-2026-rourkela-steel-plant",
@@ -261,34 +261,6 @@
       ],
       "firstSeen": "2026-07-18T01:47:21.775Z",
       "pdfUrl": "https://rac.gov.in/download/advt_156_v2.pdf"
-    },
-    {
-      "id": "ntpc-limited-deputy-manager-other-posts",
-      "source": "ntpc",
-      "org": "NTPC",
-      "title": "Deputy Manager (Mechanical Erection, C&I Erection, Civil Construction)",
-      "summary": "National Thermal Power Corporation (NTPC) has announced 9 vacancies for Deputy Manager posts in Mechanical Erection, C&I Erection, and Civil Construction under a special recruitment drive for OBC candidates. The application window is from October 16, 2026, to October 30, 2026. Candidates need a B.E./B.Tech degree in the relevant discipline with at least 60% marks and a minimum of 10 years of post-qualification executive experience, including 3 years of site experience.",
-      "advtNo": "14/26",
-      "posts": 9,
-      "url": "https://careers.ntpc.co.in/",
-      "pdfUrl": "https://www.freejobalert.com/wp-content/uploads/2026/10/NTPC-Deputy-Manager-Notification-2026.pdf",
-      "status": "closed",
-      "opensOn": "2026-10-16",
-      "closesOn": "2026-10-30",
-      "expected": null,
-      "fit": "moderate",
-      "fitLabel": "",
-      "tags": [
-        "Engineering",
-        "Mechanical"
-      ],
-      "minExperienceYears": null,
-      "maxAgeYears": null,
-      "qualification": null,
-      "experienceNote": null,
-      "eligibility": null,
-      "eligibilityReason": null,
-      "firstSeen": "2026-10-04T03:36:52.548Z"
     },
     {
       "id": "state-bank-of-india-specialist-cadre-officer-digital-marketing-department",
@@ -3374,8 +3346,8 @@
       "id": "rbi-officers-in-grade-a-general-panel-year-2026",
       "source": "rbi",
       "org": "RBI",
-      "title": "Officers in Grade ‘A’ (General) - PY 2026",
-      "summary": "Reserve Bank of India recruitment for Grade A Officers (General) in Combined Seniority Group Cadre. Selection through phase-1, phase-2 exams and interview. Open to any graduate bachelor's degree holders.",
+      "title": "Officers in Grade 'A' (General) - Panel Year 2026",
+      "summary": "Reserve Bank of India recruitment for Grade 'A' Officers (General) in Combined Seniority Group Cadre. Open to any graduate degree. Selection through phase-1, phase-2 exams and interview.",
       "advtNo": null,
       "posts": null,
       "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5241",
