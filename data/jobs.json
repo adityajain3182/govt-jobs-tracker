@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-15T17:56:14.227Z",
+  "lastScan": "2026-12-16T10:48:48.304Z",
   "jobs": [
     {
       "id": "sail-young-professionals-recruitment-2026-rourkela-steel-plant",
@@ -261,34 +261,6 @@
       ],
       "firstSeen": "2026-07-18T01:47:21.775Z",
       "pdfUrl": "https://rac.gov.in/download/advt_156_v2.pdf"
-    },
-    {
-      "id": "state-bank-of-india-specialist-cadre-officer-digital-marketing-department",
-      "source": "sbi",
-      "org": "State Bank of India",
-      "title": "Specialist Cadre Officer (Digital Marketing)",
-      "summary": "Recruitment for 4 contractual vacancies in Digital Marketing, including DVP Analytical Marketing & Campaign, DVP Digital Marketing, and Content Specialist. Online registration has been extended.",
-      "advtNo": "CRPD/SCO/2026-27/24",
-      "posts": 4,
-      "url": "https://sbi.bank.in/web/careers/current-openings",
-      "pdfUrl": null,
-      "status": "closed",
-      "opensOn": "2026-09-30",
-      "closesOn": "2026-10-31",
-      "expected": null,
-      "fit": "gated",
-      "fitLabel": "Digital Marketing roles are likely to require specific IT/CS/Electronics or marketing degrees, making it gated for a Mechanical Engineering graduate.",
-      "tags": [
-        "Management",
-        "Banking"
-      ],
-      "minExperienceYears": null,
-      "maxAgeYears": null,
-      "qualification": null,
-      "experienceNote": null,
-      "eligibility": null,
-      "eligibilityReason": null,
-      "firstSeen": "2026-10-01T03:24:04.503Z"
     },
     {
       "id": "lic-hfl-graduate-apprentice",
@@ -1970,7 +1942,7 @@
       "posts": 4,
       "url": "https://hal-india.co.in/Careers",
       "pdfUrl": null,
-      "status": "open",
+      "status": "closed",
       "opensOn": "2026-12-01",
       "closesOn": "2026-12-15",
       "expected": null,
@@ -3347,7 +3319,7 @@
       "source": "rbi",
       "org": "RBI",
       "title": "Officers in Grade 'A' (General) - Panel Year 2026",
-      "summary": "Reserve Bank of India recruitment for Grade 'A' Officers (General) in Combined Seniority Group Cadre. Open to any graduate degree. Selection through phase-1, phase-2 exams and interview.",
+      "summary": "Recruitment of officers in Grade A (General) in Combined Seniority Group Cadre. Open to general graduates. Selection through phase I, phase II online examinations and interview.",
       "advtNo": null,
       "posts": null,
       "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5241",
