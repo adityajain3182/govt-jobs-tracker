@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-16T10:48:48.304Z",
+  "lastScan": "2026-12-17T04:10:09.326Z",
   "jobs": [
     {
       "id": "sail-young-professionals-recruitment-2026-rourkela-steel-plant",
@@ -261,34 +261,6 @@
       ],
       "firstSeen": "2026-07-18T01:47:21.775Z",
       "pdfUrl": "https://rac.gov.in/download/advt_156_v2.pdf"
-    },
-    {
-      "id": "lic-hfl-graduate-apprentice",
-      "source": "regulators-sweep",
-      "org": "LIC HFL",
-      "title": "Graduate Apprentice",
-      "summary": "Recruitment for 232 Graduate Apprentice vacancies across various states and cities in India, offering a 12-month apprenticeship program.",
-      "advtNo": null,
-      "posts": 232,
-      "url": "https://www.lichousing.com/",
-      "pdfUrl": null,
-      "status": "closed",
-      "opensOn": "2026-10-20",
-      "closesOn": "2026-11-01",
-      "expected": "Online examination on 2026-11-07, document verification and interview on 2026-11-15.",
-      "fit": "strong",
-      "fitLabel": "Any graduate eligible.",
-      "tags": [
-        "Apprenticeship",
-        "Any Graduate"
-      ],
-      "minExperienceYears": null,
-      "maxAgeYears": null,
-      "qualification": null,
-      "experienceNote": null,
-      "eligibility": null,
-      "eligibilityReason": null,
-      "firstSeen": "2026-11-02T03:45:14.594Z"
     },
     {
       "id": "nabard-specialist-soc-analyst-information-security-analyst-network-security-anal",
@@ -1970,7 +1942,7 @@
       "posts": 6,
       "url": "https://careers.bhel.in",
       "pdfUrl": "https://www.bel-india.in/Documentviews.aspx?fileName=HLS-SCB-24.11.2026.pdf",
-      "status": "open",
+      "status": "closed",
       "opensOn": "2026-11-25",
       "closesOn": "2026-12-16",
       "expected": "Detailed notification regarding this recruitment will be out in February 2027.",
@@ -1997,7 +1969,7 @@
       "posts": null,
       "url": "https://uppsc.up.nic.in/",
       "pdfUrl": null,
-      "status": "open",
+      "status": "closed",
       "opensOn": null,
       "closesOn": "2026-12-16",
       "expected": null,
