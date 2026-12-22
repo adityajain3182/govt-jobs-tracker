@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-21T03:28:17.695Z",
+  "lastScan": "2026-12-22T05:06:34.199Z",
   "jobs": [
     {
       "id": "sail-young-professionals-recruitment-2026-rourkela-steel-plant",
@@ -261,34 +261,6 @@
       ],
       "firstSeen": "2026-07-18T01:47:21.775Z",
       "pdfUrl": "https://rac.gov.in/download/advt_156_v2.pdf"
-    },
-    {
-      "id": "railway-recruitment-board-rrb-ntpc-graduate-level-recruitment-2026",
-      "source": "rrb",
-      "org": "Railway Recruitment Board (RRB)",
-      "title": "NTPC Graduate Level Recruitment (CEN 06/2026)",
-      "summary": "Recruitment for various Non-Technical Popular Categories (Graduate Level) posts including Goods Train Manager, Chief Commercial Cum Ticket Supervisor, Junior Accounts Assistant cum Typist, and Senior Clerk Cum Typist. A total of 3,548 vacancies were announced. The application window has closed, but it was within the last 21 days.",
-      "advtNo": "CEN 06/2026",
-      "posts": 3548,
-      "url": "https://rrbapply.gov.in/",
-      "pdfUrl": "https://rrb.indianrailways.gov.in/uploads/files/CEN_06_2026_NTPC_Graduate_Notification.pdf",
-      "status": "closed",
-      "opensOn": "2026-10-08",
-      "closesOn": "2026-11-06",
-      "expected": "CBT 1 date not announced yet",
-      "fit": "strong",
-      "fitLabel": "Graduate-level administrative/supervisory roles, including management-oriented posts. B.Tech eligible.",
-      "tags": [
-        "Railway",
-        "Government Job"
-      ],
-      "minExperienceYears": null,
-      "maxAgeYears": null,
-      "qualification": null,
-      "experienceNote": null,
-      "eligibility": null,
-      "eligibilityReason": null,
-      "firstSeen": "2026-08-04T01:52:17.829Z"
     },
     {
       "id": "lic-housing-finance-limited-management-trainee-marketing-sales-recruitment-2026",
@@ -1875,21 +1847,21 @@
       "id": "sbi-specialist-cadre-officer-regular-basis",
       "source": "sbi",
       "org": "SBI",
-      "title": "Specialist Cadre Officer (Fixed Term Employment Basis)",
-      "summary": "Recruitment of Specialist Cadre Officers on Fixed Term Employment Basis. Application window open until 31.12.2026.",
-      "advtNo": "CRPD/SCO/2026-27/35",
+      "title": "Specialist Cadre Officer on Regular Basis",
+      "summary": "Recruitment of Specialist Cadre Officer on regular basis. Online registration extended till 30-12-2026.",
+      "advtNo": "CRPD/SCO/2026-27/32",
       "posts": null,
       "url": "https://sbi.bank.in/web/careers/current-openings",
-      "pdfUrl": "https://sbi.bank.in/documents/77530/57941334/FINAL++ADVT+SCO+35++%281%29.pdf/7d8f73bd-bdec-6ff8-e50d-9dfea328a33e?t=1796884969238",
+      "pdfUrl": "https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598",
       "status": "open",
       "opensOn": "2026-12-10",
-      "closesOn": "2026-12-31",
+      "closesOn": "2026-12-30",
       "expected": null,
       "fit": "gated",
       "fitLabel": "Degree-gated: Specialized/Tech",
       "tags": [
-        "Fixed Term",
-        "Experienced"
+        "Regular Basis",
+        "Banking"
       ],
       "minExperienceYears": null,
       "maxAgeYears": null,
@@ -3070,7 +3042,7 @@
       "source": "rbi",
       "org": "RBI",
       "title": "Officers in Grade 'A' (General) - Panel Year 2026",
-      "summary": "Recruitment for Officers in Grade 'A' (Direct Recruit) in Combined Seniority Group Cadre. Open to any graduate bachelor's degree holders. Selection via online examinations and interview.",
+      "summary": "Reserve Bank of India recruitment for Grade A Officers (General) under Combined Seniority Group Cadre. Open to any graduate, selection through online examinations and interview stages.",
       "advtNo": null,
       "posts": null,
       "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5241",
