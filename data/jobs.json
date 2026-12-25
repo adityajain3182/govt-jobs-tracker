@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-24T04:27:51.657Z",
+  "lastScan": "2026-12-25T04:06:41.432Z",
   "jobs": [
     {
       "id": "sail-young-professionals-recruitment-2026-rourkela-steel-plant",
@@ -1847,20 +1847,20 @@
       "id": "sbi-specialist-cadre-officer-regular-basis",
       "source": "sbi",
       "org": "SBI",
-      "title": "Specialist Cadre Officer on Regular Basis",
-      "summary": "Recruitment of Specialist Cadre Officer on regular basis. Online registration extended till 30-12-2026.",
+      "title": "Specialist Cadre Officer on Regular Basis (Advt No. 32)",
+      "summary": "State Bank of India recruitment of Specialist Cadre Officer on regular basis. Online registration extended till 30.12.2026.",
       "advtNo": "CRPD/SCO/2026-27/32",
       "posts": null,
-      "url": "https://sbi.bank.in/web/careers/current-openings",
+      "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
       "pdfUrl": "https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598",
       "status": "open",
       "opensOn": "2026-12-10",
       "closesOn": "2026-12-30",
       "expected": null,
-      "fit": "gated",
-      "fitLabel": "Degree-gated: Specialized/Tech",
+      "fit": "moderate",
+      "fitLabel": "Moderate fit — regular",
       "tags": [
-        "Regular Basis",
+        "Regular",
         "Banking"
       ],
       "minExperienceYears": null,
