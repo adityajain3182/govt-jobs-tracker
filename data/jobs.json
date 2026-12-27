@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-26T04:06:03.517Z",
+  "lastScan": "2026-12-27T03:48:19.674Z",
   "jobs": [
     {
       "id": "sail-young-professionals-recruitment-2026-rourkela-steel-plant",
@@ -3041,13 +3041,13 @@
       "id": "rbi-officers-in-grade-a-general-panel-year-2026",
       "source": "rbi",
       "org": "RBI",
-      "title": "Recruitment for the Post of Officers in Grade 'A' (General) - Panel Year 2026",
-      "summary": "Reserve Bank of India recruitment of Grade 'A' Officers (General) in Combined Seniority Group Cadre. Open to any graduate bachelor's degree holders. Selection through online examination and interview.",
+      "title": "Officers in Grade 'A' (General) - Panel Year 2026",
+      "summary": "Reserve Bank of India recruitment for Officers in Grade 'A' (General) in Combined Seniority Group Cadre. Open to any graduate bachelor's degree holders. Selection via preliminary exam, main exam, and interview.",
       "advtNo": null,
       "posts": null,
       "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5241",
       "pdfUrl": null,
-      "status": "closed",
+      "status": "open",
       "opensOn": "2026-12-04",
       "closesOn": null,
       "expected": null,
@@ -3055,7 +3055,7 @@
       "fitLabel": "Strong fit — management",
       "tags": [
         "Any graduate",
-        "Management"
+        "Management role"
       ],
       "minExperienceYears": null,
       "maxAgeYears": null,
