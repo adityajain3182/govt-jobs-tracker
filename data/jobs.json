@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-28T04:10:42.293Z",
+  "lastScan": "2026-12-29T05:34:51.981Z",
   "jobs": [
     {
       "id": "sail-young-professionals-recruitment-2026-rourkela-steel-plant",
@@ -261,62 +261,6 @@
       ],
       "firstSeen": "2026-07-18T01:47:21.775Z",
       "pdfUrl": "https://rac.gov.in/download/advt_156_v2.pdf"
-    },
-    {
-      "id": "ntpc-green-energy-limited-executive-re-human-resources",
-      "source": "ntpc",
-      "org": "NTPC",
-      "title": "Executive (Civil, Electrical, Mechanical)",
-      "summary": "Recruitment for 6 Executive posts in Civil, Electrical, and Mechanical Engineering disciplines for the Gas Engine Based Power Project at Great Nicobar Island (GNI) on a fixed-term basis. Candidates with a B.E./B.Tech degree in the relevant engineering discipline and at least one year of post-qualification executive experience were eligible to apply.",
-      "advtNo": "15/26",
-      "posts": 6,
-      "url": "https://careers.ntpc.co.in",
-      "pdfUrl": "https://careers.ntpc.co.in/",
-      "status": "closed",
-      "opensOn": "2026-10-30",
-      "closesOn": "2026-11-13",
-      "expected": null,
-      "fit": "moderate",
-      "fitLabel": "B.Tech Mechanical is eligible, but candidate's experience is in software, not core mechanical engineering.",
-      "tags": [
-        "Engineering",
-        "Executive"
-      ],
-      "minExperienceYears": null,
-      "maxAgeYears": null,
-      "qualification": null,
-      "experienceNote": null,
-      "eligibility": null,
-      "eligibilityReason": null,
-      "firstSeen": "2026-08-17T00:47:42.378Z"
-    },
-    {
-      "id": "hindustan-aeronautics-limited-hal-apprenticeship-engineering-graduate-non-engine",
-      "source": "psu-sweep",
-      "org": "Hindustan Aeronautics Limited (HAL)",
-      "title": "Apprenticeship (Engineering Graduate, Non-Engineering Graduate, Technician)",
-      "summary": "Hindustan Aeronautics Limited (HAL), Avionics Division, Korwa, Amethi, has invited applications for Engineering Graduate, Non-Engineering Graduate, Technician (Engineering Diploma) and Technician (Non-Engineering Diploma) Apprentices for 2026-27. Candidates with B.E./B.Tech., BCA, B.Sc., B.Com, BA, Engineering Diploma, GNM or MOM&SP qualifications can apply.",
-      "advtNo": "Notification dated 29 October 2026",
-      "posts": null,
-      "url": "https://hal-india.co.in/",
-      "pdfUrl": null,
-      "status": "closed",
-      "opensOn": null,
-      "closesOn": "2026-11-13",
-      "expected": null,
-      "fit": "moderate",
-      "fitLabel": "Apprenticeship (Core Engineering eligible)",
-      "tags": [
-        "Apprenticeship",
-        "Engineering"
-      ],
-      "minExperienceYears": null,
-      "maxAgeYears": null,
-      "qualification": null,
-      "experienceNote": null,
-      "eligibility": null,
-      "eligibilityReason": null,
-      "firstSeen": "2026-11-03T04:50:11.846Z"
     },
     {
       "id": "railway-recruitment-board-rrb-non-technical-popular-categories-ntpc-graduate-lev",
@@ -1670,7 +1614,7 @@
       "posts": 415,
       "url": "https://careers.bhel.in/",
       "pdfUrl": null,
-      "status": "open",
+      "status": "closed",
       "opensOn": "2026-11-25",
       "closesOn": "2026-12-28",
       "expected": null,
@@ -1698,7 +1642,7 @@
       "posts": null,
       "url": "https://careers.bhel.in",
       "pdfUrl": null,
-      "status": "open",
+      "status": "closed",
       "opensOn": "2026-11-25",
       "closesOn": "2026-12-28",
       "expected": null,
@@ -1723,7 +1667,7 @@
       "posts": 103,
       "url": "https://careers.bhel.in",
       "pdfUrl": null,
-      "status": "open",
+      "status": "closed",
       "opensOn": "2026-11-25",
       "closesOn": "2026-12-28",
       "expected": null,
@@ -2936,8 +2880,8 @@
       "id": "rbi-officers-in-grade-a-general-panel-year-2026",
       "source": "rbi",
       "org": "RBI",
-      "title": "Recruitment for the Post of Officers in Grade 'A' (Direct Recruit-DR) (On Probation-OP) (General) in Combined Seniority Group (CSG) Cadre - Panel Year (PY) - 2026",
-      "summary": "Recruitment for Officers in Grade A General stream in RBI. Open to graduates with minimum required aggregate marks. Selection via online exams and interview.",
+      "title": "Officers in Grade 'T' (Direct Recruit-DR) (General) in CSG Cadre - Panel Year 2026",
+      "summary": "Reserve Bank of India recruitment for Officers in Grade 'A' (General) under Combined Seniority Group Cadre for Panel Year 2026. Open to graduates, selection through multi-stage competitive examinations.",
       "advtNo": null,
       "posts": null,
       "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5241",
@@ -2947,9 +2891,10 @@
       "closesOn": null,
       "expected": null,
       "fit": "strong",
-      "fitLabel": "Strong fit — management / any graduate",
+      "fitLabel": "Strong fit — management",
       "tags": [
-        "Any graduate"
+        "Any graduate",
+        "Management"
       ],
       "minExperienceYears": null,
       "maxAgeYears": null,
@@ -2985,6 +2930,60 @@
       "eligibility": null,
       "eligibilityReason": null,
       "firstSeen": "2026-12-14T11:49:03.163Z"
+    },
+    {
+      "id": "isro-department-of-space-group-a-and-group-b-posts-in-department-of-space-secret",
+      "source": "isro",
+      "org": "ISRO · Department of Space",
+      "title": "Group-A and Group-B Posts in Department of Space Secretariat",
+      "summary": "Recruitment for Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis. Last date extended.",
+      "advtNo": "A.26011/1/2025-I (Vol.II)",
+      "posts": null,
+      "url": "https://www.isro.gov.in/DOSRecruitment10.html",
+      "pdfUrl": null,
+      "status": "open",
+      "opensOn": "2026-12-16",
+      "closesOn": null,
+      "expected": null,
+      "fit": "moderate",
+      "fitLabel": "Moderate fit — deputation",
+      "tags": [
+        "Deputation"
+      ],
+      "minExperienceYears": null,
+      "maxAgeYears": null,
+      "qualification": null,
+      "experienceNote": null,
+      "eligibility": null,
+      "eligibilityReason": null,
+      "firstSeen": "2026-12-29T05:26:54.043Z"
+    },
+    {
+      "id": "isro-nesac-project-scientist-c-research-scientist-jrf-project-associate",
+      "source": "isro",
+      "org": "ISRO · NESAC",
+      "title": "Project Scientist-C, Research Scientist, JRF, Project Associate",
+      "summary": "Recruitment to temporary positions of Project Scientist-C, Research Scientist, Junior Research Fellow, Project Associate-II and Project Associate-I at NESAC.",
+      "advtNo": "NESAC/RMT-TEMP/WI-03/2026",
+      "posts": "Temporary positions",
+      "url": "https://www.isro.gov.in/NESACRecruitment25.html",
+      "pdfUrl": null,
+      "status": "open",
+      "opensOn": "2026-12-15",
+      "closesOn": null,
+      "expected": null,
+      "fit": "moderate",
+      "fitLabel": "Moderate fit — research/project",
+      "tags": [
+        "Research"
+      ],
+      "minExperienceYears": null,
+      "maxAgeYears": null,
+      "qualification": null,
+      "experienceNote": null,
+      "eligibility": null,
+      "eligibilityReason": null,
+      "firstSeen": "2026-12-29T05:26:54.043Z"
     }
   ]
 }
