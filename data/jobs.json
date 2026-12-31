@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-30T04:29:33.230Z",
+  "lastScan": "2026-12-31T04:40:26.504Z",
   "jobs": [
     {
       "id": "sail-young-professionals-recruitment-2026-rourkela-steel-plant",
@@ -261,62 +261,6 @@
       ],
       "firstSeen": "2026-07-18T01:47:21.775Z",
       "pdfUrl": "https://rac.gov.in/download/advt_156_v2.pdf"
-    },
-    {
-      "id": "railway-recruitment-board-rrb-non-technical-popular-categories-ntpc-graduate-lev",
-      "source": "rrb",
-      "org": "Railway Recruitment Board",
-      "title": "Non-Technical Popular Categories (Undergraduate Level)",
-      "summary": "Recruitment for various undergraduate-level posts such as Commercial Cum Ticket Clerk, Accounts Clerk Cum Typist, Junior Clerk Cum Typist, and Trains Clerk.",
-      "advtNo": "CEN 07/2026",
-      "posts": 1688,
-      "url": "https://www.rrbapply.gov.in/",
-      "pdfUrl": null,
-      "status": "closed",
-      "opensOn": "2026-10-15",
-      "closesOn": "2026-11-15",
-      "expected": null,
-      "fit": "strong",
-      "fitLabel": "Any-graduate clerical/management-support roles",
-      "tags": [
-        "NTPC",
-        "Undergraduate"
-      ],
-      "minExperienceYears": null,
-      "maxAgeYears": null,
-      "qualification": null,
-      "experienceNote": null,
-      "eligibility": null,
-      "eligibilityReason": null,
-      "firstSeen": "2026-10-14T02:58:34.612Z"
-    },
-    {
-      "id": "railway-recruitment-board-rrb-ntpc-undergraduate-level-recruitment-cen-07-2026",
-      "source": "rrb",
-      "org": "Railway Recruitment Board (RRB)",
-      "title": "NTPC Undergraduate Level Recruitment (CEN 07/2026)",
-      "summary": "Recruitment for various Non-Technical Popular Categories (Undergraduate Level) posts including Commercial Cum Ticket Clerk, Accounts Clerk cum Typist, Junior Clerk cum Typist, and Trains Clerk. A total of 1,688 vacancies were announced. The application window has closed within the last 21 days, and a modification window is open until 2026-11-25.",
-      "advtNo": "CEN 07/2026",
-      "posts": 1688,
-      "url": "https://rrbapply.gov.in/",
-      "pdfUrl": null,
-      "status": "closed",
-      "opensOn": "2026-10-15",
-      "closesOn": "2026-11-15",
-      "expected": null,
-      "fit": "moderate",
-      "fitLabel": "Clerical/administrative roles, not directly management/IT. Candidate is overqualified but eligible.",
-      "tags": [
-        "Railway",
-        "Government Job"
-      ],
-      "minExperienceYears": null,
-      "maxAgeYears": null,
-      "qualification": null,
-      "experienceNote": null,
-      "eligibility": null,
-      "eligibilityReason": null,
-      "firstSeen": "2026-11-20T05:06:47.913Z"
     },
     {
       "id": "sbi-engagement-of-specialist-cadre-officers-wealth-management",
@@ -1692,7 +1636,7 @@
       "posts": null,
       "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
       "pdfUrl": "https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598",
-      "status": "open",
+      "status": "closed",
       "opensOn": "2026-12-10",
       "closesOn": "2026-12-30",
       "expected": null,
@@ -2984,6 +2928,33 @@
       "eligibility": null,
       "eligibilityReason": null,
       "firstSeen": "2026-12-29T05:26:54.043Z"
+    },
+    {
+      "id": "rbi-officers-in-grade-a-general-csg-edit-window",
+      "source": "rbi",
+      "org": "RBI",
+      "title": "Officers in Grade A General (CSG) - Edit Window",
+      "summary": "Edit window for candidates to modify or rectify application forms for Grade A General officers in the Reserve Bank of India.",
+      "advtNo": null,
+      "posts": null,
+      "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5272",
+      "pdfUrl": null,
+      "status": "open",
+      "opensOn": "2026-12-31",
+      "closesOn": null,
+      "expected": null,
+      "fit": "strong",
+      "fitLabel": "Strong fit — management",
+      "tags": [
+        "Any graduate"
+      ],
+      "minExperienceYears": null,
+      "maxAgeYears": null,
+      "qualification": null,
+      "experienceNote": null,
+      "eligibility": null,
+      "eligibilityReason": null,
+      "firstSeen": "2026-12-31T04:35:34.746Z"
     }
   ]
 }
