@@ -1,5 +1,5 @@
 {
-  "lastScan": "2026-12-31T04:40:26.504Z",
+  "lastScan": "2027-01-01T04:56:15.505Z",
   "jobs": [
     {
       "id": "sail-young-professionals-recruitment-2026-rourkela-steel-plant",
@@ -261,60 +261,6 @@
       ],
       "firstSeen": "2026-07-18T01:47:21.775Z",
       "pdfUrl": "https://rac.gov.in/download/advt_156_v2.pdf"
-    },
-    {
-      "id": "sbi-engagement-of-specialist-cadre-officers-wealth-management",
-      "source": "sbi",
-      "org": "SBI",
-      "title": "Specialist Cadre Officers (Digital Banking)",
-      "summary": "Engagement of Specialist Cadre Officers on fixed term employment, likely in Digital Banking. Online registration was extended till 16.11.2026.",
-      "advtNo": "CRPD/SCO/2026-27/30",
-      "posts": 6,
-      "url": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-30/apply",
-      "pdfUrl": "https://sbi.bank.in/documents/77530/57941334/17102026_Detail_ADV_CRPD_SCO_2026-27_30.pdf/226b6572-e6bd-2b73-f266-dc7db9b282bd?t=1792240760461",
-      "status": "closed",
-      "opensOn": "2026-10-19",
-      "closesOn": "2026-11-16",
-      "expected": null,
-      "fit": "gated",
-      "fitLabel": "Degree-gated: CS/IT",
-      "tags": [
-        "Contractual"
-      ],
-      "minExperienceYears": null,
-      "maxAgeYears": null,
-      "qualification": null,
-      "experienceNote": null,
-      "eligibility": null,
-      "eligibilityReason": null,
-      "firstSeen": "2026-07-10T12:00:00.000Z"
-    },
-    {
-      "id": "isro-dos-accounts-officer-finance",
-      "source": "isro",
-      "org": "ISRO · DOS Secretariat",
-      "title": "Accounts Officer (Finance)",
-      "summary": "Recruitment for Accounts Officer (Finance) in DOS Secretariat. Eligibility typically requires a finance/commerce degree, making it a degree-gated role for a Mechanical Engineer.",
-      "advtNo": "A.26012/1/2023-I (Vol.II)",
-      "posts": null,
-      "url": "https://www.isro.gov.in/DOSRecruitment11.html",
-      "pdfUrl": null,
-      "status": "closed",
-      "opensOn": "2026-10-26",
-      "closesOn": "2026-11-16",
-      "expected": null,
-      "fit": "gated",
-      "fitLabel": "Degree-gated: Finance",
-      "tags": [
-        "Finance role"
-      ],
-      "minExperienceYears": null,
-      "maxAgeYears": null,
-      "qualification": null,
-      "experienceNote": null,
-      "eligibility": null,
-      "eligibilityReason": null,
-      "firstSeen": "2026-10-27T03:07:29.285Z"
     },
     {
       "id": "national-institute-of-electronics-and-information-technology-nielit-programmer-a",
@@ -2825,20 +2771,20 @@
       "source": "rbi",
       "org": "RBI",
       "title": "Officers in Grade 'A' (General) - Panel Year 2026",
-      "summary": "Reserve Bank of India recruitment for Officers in Grade A (General) under Combined Seniority Group Cadre. Open to any graduate bachelor's degree holders. Selection through phases of examinations and interviews.",
+      "summary": "Edit window for candidates to modify or rectify application forms for Grade 'A' General officers in the Combined Seniority Group cadre.",
       "advtNo": null,
       "posts": null,
-      "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5241",
+      "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5272",
       "pdfUrl": null,
       "status": "open",
-      "opensOn": "2026-12-04",
+      "opensOn": "2026-12-31",
       "closesOn": null,
       "expected": null,
       "fit": "strong",
       "fitLabel": "Strong fit — management",
       "tags": [
         "Any graduate",
-        "Management"
+        "Grade A Officer"
       ],
       "minExperienceYears": null,
       "maxAgeYears": null,
@@ -2955,6 +2901,34 @@
       "eligibility": null,
       "eligibilityReason": null,
       "firstSeen": "2026-12-31T04:35:34.746Z"
+    },
+    {
+      "id": "rbi-lateral-recruitment-of-liaison-officers-on-full-time-contract-basis",
+      "source": "rbi",
+      "org": "RBI",
+      "title": "Lateral Recruitment of Liaison Officers on Full-Time Contract Basis",
+      "summary": "Reserve Bank of India invites applications for Liaison Officers on a full-time contract basis. Selection through interview.",
+      "advtNo": null,
+      "posts": null,
+      "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5273",
+      "pdfUrl": null,
+      "status": "open",
+      "opensOn": "2027-01-01",
+      "closesOn": null,
+      "expected": null,
+      "fit": "strong",
+      "fitLabel": "Strong fit — management",
+      "tags": [
+        "Contract basis",
+        "Management"
+      ],
+      "minExperienceYears": null,
+      "maxAgeYears": null,
+      "qualification": null,
+      "experienceNote": null,
+      "eligibility": null,
+      "eligibilityReason": null,
+      "firstSeen": "2027-01-01T04:51:23.010Z"
     }
   ]
 }
