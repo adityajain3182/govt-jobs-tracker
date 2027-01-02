@@ -1,5 +1,5 @@
 {
-  "lastScan": "2027-01-01T04:56:15.505Z",
+  "lastScan": "2027-01-02T04:23:32.874Z",
   "jobs": [
     {
       "id": "sail-young-professionals-recruitment-2026-rourkela-steel-plant",
@@ -1629,6 +1629,34 @@
       "firstSeen": "2026-11-28T05:47:13.405Z"
     },
     {
+      "id": "state-bank-of-india-specialist-cadre-officer-on-fixed-term-employment-basis",
+      "source": "sbi",
+      "org": "State Bank of India",
+      "title": "Specialist Cadre Officer on Fixed Term Employment Basis",
+      "summary": "State Bank of India invites applications for Specialist Cadre Officers on Fixed Term Employment basis under Advertisement No. CRPD/SCO/2026-27/37.",
+      "advtNo": "CRPD/SCO/2026-27/37",
+      "posts": null,
+      "url": "https://sbi.bank.in/web/careers/current-openings",
+      "pdfUrl": "https://sbi.bank.in/documents/77530/57941334/22122026_DRAFT+ADVT+_SCO+_37.pdf/56b7f3dc-3371-9845-cd5b-1315ed4ba13b?t=1797933817281",
+      "status": "open",
+      "opensOn": "2026-12-22",
+      "closesOn": "2027-01-11",
+      "expected": null,
+      "fit": "moderate",
+      "fitLabel": "Moderate fit — specialist",
+      "tags": [
+        "Banking",
+        "Specialist Officer"
+      ],
+      "minExperienceYears": null,
+      "maxAgeYears": null,
+      "qualification": null,
+      "experienceNote": null,
+      "eligibility": null,
+      "eligibilityReason": null,
+      "firstSeen": "2027-01-02T04:18:36.631Z"
+    },
+    {
       "id": "union-public-service-commission-upsc-civil-services-examination-cse-2027",
       "source": "upsc",
       "org": "UPSC",
@@ -2435,21 +2463,22 @@
     {
       "id": "isro-dos-secretariat-group-a-and-group-b-posts-deputation",
       "source": "isro",
-      "org": "ISRO · DoS Secretariat",
-      "title": "Group-A and Group-B posts (Deputation)",
-      "summary": "Inviting applications for Group-A and Group-B posts in Department of Space Secretariat, Bengaluru, on deputation basis. Application deadline extended.",
+      "org": "ISRO · Department of Space Secretariat",
+      "title": "Group-A and Group-B Posts on Deputation",
+      "summary": "Filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis. Notice extended on 16.12.2026.",
       "advtNo": "A.26011/1/2025-I (Vol.II)",
       "posts": null,
       "url": "https://www.isro.gov.in/DOSRecruitment10.html",
       "pdfUrl": null,
       "status": "open",
-      "opensOn": "2026-10-15",
+      "opensOn": "2026-12-16",
       "closesOn": null,
       "expected": null,
       "fit": "strong",
-      "fitLabel": "Strong fit — management",
+      "fitLabel": "Strong fit — management/admin",
       "tags": [
-        "Deputation"
+        "Deputation",
+        "Administrative"
       ],
       "minExperienceYears": null,
       "maxAgeYears": null,
@@ -2770,8 +2799,8 @@
       "id": "rbi-officers-in-grade-a-general-panel-year-2026",
       "source": "rbi",
       "org": "RBI",
-      "title": "Officers in Grade 'A' (General) - Panel Year 2026",
-      "summary": "Edit window for candidates to modify or rectify application forms for Grade 'A' General officers in the Combined Seniority Group cadre.",
+      "title": "Officers in Grade ‘A’ (General) - Panel Year 2026",
+      "summary": "Edit window for candidates to modify or rectify application forms for Grade A General officers in the Combined Seniority Group Cadre.",
       "advtNo": null,
       "posts": null,
       "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5272",
@@ -2851,7 +2880,7 @@
     {
       "id": "isro-nesac-project-scientist-c-research-scientist-jrf-project-associate",
       "source": "isro",
-      "org": "ISRO · NESAC",
+      "org": "NESAC · Department of Space",
       "title": "Project Scientist-C, Research Scientist, JRF, Project Associate",
       "summary": "Recruitment to temporary positions of Project Scientist-C, Research Scientist, Junior Research Fellow, Project Associate-II and Project Associate-I at NESAC.",
       "advtNo": "NESAC/RMT-TEMP/WI-03/2026",
@@ -2863,9 +2892,9 @@
       "closesOn": null,
       "expected": null,
       "fit": "moderate",
-      "fitLabel": "Moderate fit — research/project",
+      "fitLabel": "Moderate fit — technical",
       "tags": [
-        "Research"
+        "Research & Project Roles"
       ],
       "minExperienceYears": null,
       "maxAgeYears": null,
@@ -2907,7 +2936,7 @@
       "source": "rbi",
       "org": "RBI",
       "title": "Lateral Recruitment of Liaison Officers on Full-Time Contract Basis",
-      "summary": "Reserve Bank of India invites applications for Liaison Officers on a full-time contract basis. Selection through interview.",
+      "summary": "Engagement of Liaison Officers on full-time contract basis in the Reserve Bank of India through application and interview process.",
       "advtNo": null,
       "posts": null,
       "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5273",
@@ -2919,8 +2948,7 @@
       "fit": "strong",
       "fitLabel": "Strong fit — management",
       "tags": [
-        "Contract basis",
-        "Management"
+        "Contract Basis"
       ],
       "minExperienceYears": null,
       "maxAgeYears": null,
@@ -2929,6 +2957,34 @@
       "eligibility": null,
       "eligibilityReason": null,
       "firstSeen": "2027-01-01T04:51:23.010Z"
+    },
+    {
+      "id": "rbi-lateral-recruitment-of-chief-technology-officer-cto-chief-artificial-intelli",
+      "source": "rbi",
+      "org": "RBI",
+      "title": "Lateral Recruitment of Chief Technology Officer (CTO), Chief Artificial Intelligence Officer (CAIO), Chief FinTech Officer (CFTO) and Chief Information Security Officer (CISO)",
+      "summary": "Lateral recruitment for senior IT leadership roles on full-time contract basis in the Reserve Bank of India. Selection involves shortlisting and interview.",
+      "advtNo": null,
+      "posts": null,
+      "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5275",
+      "pdfUrl": null,
+      "status": "open",
+      "opensOn": "2027-01-01",
+      "closesOn": null,
+      "expected": null,
+      "fit": "gated",
+      "fitLabel": "Degree-gated: CS/IT",
+      "tags": [
+        "Contract Basis",
+        "Executive"
+      ],
+      "minExperienceYears": null,
+      "maxAgeYears": null,
+      "qualification": null,
+      "experienceNote": null,
+      "eligibility": null,
+      "eligibilityReason": null,
+      "firstSeen": "2027-01-02T04:18:40.239Z"
     }
   ]
 }
